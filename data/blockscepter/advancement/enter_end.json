@@ -1,0 +1,13 @@
+{
+    "criteria": {
+        "enter_end": {
+            "trigger": "changed_dimension",
+            "conditions": {
+                "to": "minecraft:the_end"
+            }
+        }
+    },
+    "rewards": {
+        "function": "blockscepter:system/load"
+    }
+}

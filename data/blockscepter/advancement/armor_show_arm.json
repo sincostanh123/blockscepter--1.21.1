@@ -1,0 +1,15 @@
+{
+    "criteria": {
+        "interacting": {
+            "trigger": "player_interacted_with_entity",
+            "conditions": {
+                "entity": {
+                    "type": "armor_stand"
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "blockscepter:otherthings/show_arm"
+    }
+}

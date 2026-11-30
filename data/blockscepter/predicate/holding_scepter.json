@@ -1,0 +1,37 @@
+{
+    "condition": "any_of",
+    "terms": [
+        {
+            "condition": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "equipment": {
+                    "mainhand": {
+                        "items": "crossbow",
+                        "components": {
+                            "custom_data": {
+                                "blockscepter":1
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "condition": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "equipment": {
+                    "mainhand": {
+                        "items": "crossbow",
+                        "components": {
+                            "custom_data": {
+                                "creation_scepter":1
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    ]
+}

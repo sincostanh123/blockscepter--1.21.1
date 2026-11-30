@@ -1,0 +1,17 @@
+{
+    "condition": "entity_properties",
+    "entity": "this",
+    "predicate": {
+        "equipment": {
+            "mainhand": {
+                "items": "crossbow",
+                "components": {
+                    "custom_data": {
+                        "blockscepter": 1
+                    }
+                }
+            },
+            "offhand": {"items": "netherite_block"}
+        }
+    }
+}

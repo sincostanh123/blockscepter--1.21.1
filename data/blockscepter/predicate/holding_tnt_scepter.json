@@ -1,0 +1,18 @@
+{
+    "condition": "entity_properties",
+    "entity": "this",
+    "predicate": {
+        "equipment": {
+            "mainhand": {
+                "components": {
+                    "minecraft:custom_data": {
+                        "blockscepter":1
+                    }
+                }
+            },
+            "offhand": {
+                "items": ["minecraft:tnt"]
+            }
+        }
+    }
+}

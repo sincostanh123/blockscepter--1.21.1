@@ -1,0 +1,2 @@
+execute positioned ^ ^ ^3 as @e[type=!item,distance=..2.9] at @s run fill ~-1 ~ ~-1 ~1 ~1 ~1 powder_snow
+execute positioned ^ ^ ^3 as @e[type=!item,distance=..2.9] at @s run data modify entity @s TicksFrozen set value 1000s

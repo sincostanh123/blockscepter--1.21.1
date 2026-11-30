@@ -1,0 +1,25 @@
+{
+    "criteria": {
+        "a": {
+            "trigger": "player_hurt_entity",
+            "conditions": {
+                "player": {
+                    "equipment": {
+                        "mainhand": {
+                            "items": "crossbow",
+                            "components": {
+                                "custom_data": {
+                                    "blockscepter": 1
+                                }
+                            }
+                        },
+                        "offhand": {"items": "#blockscepter:ice"}
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "blockscepter:scepter_hold/ice1"
+    }
+}

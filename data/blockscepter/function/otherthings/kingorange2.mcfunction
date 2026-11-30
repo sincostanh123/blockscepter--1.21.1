@@ -1,0 +1,2 @@
+summon armor_stand ~ ~ ~ {HandItems:[{id:"crossbow",components:{"minecraft:custom_data":{blockscepter:1b},"minecraft:custom_model_data":3,"minecraft:custom_name":'"权杖"'}},{}],Pose:{LeftArm:[-10f,-10f,0f],RightArm:[30f,0f,10f],LeftLeg:[0f,0f,-10f],RightLeg:[0f,0f,10f]},ShowArms:1b,NoBasePlate:1b,NoGravity:1b,ArmorItems:[{},{},{},{id:"golden_helmet"}],CustomName:'"KingOrange"',CustomNameVisible:1b,DisabledSlots:4194303,Invulnerable:1b}
+data modify entity @n[type=armor_stand] Rotation set from entity @s Rotation

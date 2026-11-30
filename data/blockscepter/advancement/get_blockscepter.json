@@ -1,0 +1,39 @@
+{
+    "criteria": {
+        "blockscepter": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                    "items": "crossbow",
+                        "components": {
+                            "custom_data": {
+                                "blockscepter":1
+                            }
+                        }
+                    }
+                ]
+            }
+        
+        }
+    },
+    "display": {
+        "description": "合成一个权杖",
+        "icon": {
+            "count": 1,
+            "id": "minecraft:crossbow",
+            "components": {
+                "custom_model_data": 1
+            }
+        },
+        "title": {"text": "王登其座","color": "yellow","bold": true},
+        "background": "minecraft:textures/item/creation_core_side.png"
+    },
+    "sends_telemetry_event": true,
+    "rewards": {
+        "experience": 50,
+        "recipes": [
+            "blockscepter:creation_core"
+        ]
+    }
+}

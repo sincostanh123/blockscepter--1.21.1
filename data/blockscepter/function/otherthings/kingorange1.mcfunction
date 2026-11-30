@@ -1,0 +1,5 @@
+summon armor_stand ~ ~ ~ {HandItems:[{id:"crossbow",components:{"minecraft:custom_data":{blockscepter:1b},"minecraft:custom_model_data":2,"minecraft:custom_name":'"权杖"'}},{id:"carrot_on_a_stick",components:{"minecraft:custom_data":{creation_core:1b},"minecraft:custom_model_data":2,"unbreakable":{},"minecraft:enchantments":{"unbreaking":3},"custom_name":'"创造核心"'}}],Pose:{LeftArm:[-120f,20f,0f],RightArm:[-90f,-20f,0f],LeftLeg:[0f,0f,-10f],RightLeg:[0f,0f,10f],Head:[-10f,0f,0f]},ShowArms:1b,NoBasePlate:1b,NoGravity:1b,ArmorItems:[{},{},{},{id:"golden_helmet"}],CustomName:'"KingOrange"',CustomNameVisible:1b,DisabledSlots:4194303,Invulnerable:1b}
+data modify entity @n[type=armor_stand] Rotation set from entity @s Rotation
+
+
+#{id:"minecraft:leather_boots",components:{dyed_color:{rgb:13460992}}},{id:"minecraft:leather_leggings",components:{dyed_color:{rgb:13460992}}},{id:"minecraft:leather_chestplate",components:{dyed_color:{rgb:13460992}}},

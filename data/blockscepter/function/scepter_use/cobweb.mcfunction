@@ -1,0 +1,1 @@
+execute positioned ^ ^ ^2.5 as @e[type=!item,distance=..2.4] at @s run fill ~ ~ ~ ~ ~1 ~ cobweb

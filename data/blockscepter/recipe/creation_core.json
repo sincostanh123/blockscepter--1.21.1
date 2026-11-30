@@ -1,0 +1,54 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "ABC",
+        "DEF",
+        "GHI"
+    ],
+    "key": {
+        "A": {
+            "item": "netherite_block"
+        },
+        "B": {
+            "item": "nether_star"
+        },
+        "C": {
+            "item": "obsidian"
+        },
+        "D": {
+            "item": "diamond_block"
+        },
+        "E": {
+            "item": "grass_block"
+        },
+        "F": {
+            "item": "lodestone"
+        },
+        "G": {
+            "item": "purpur_block"
+        },
+        "H": {
+            "item": "dragon_egg"
+        },
+        "I": {
+            "item": "ender_eye"
+        }
+    },
+    "result": {
+        "id": "carrot_on_a_stick",
+        "components": {
+            "custom_data": {
+                "creation_core": 1
+            },
+            "custom_model_data": 2,
+            "item_name": "创造核心",
+            "enchantments": {
+                "infinity": 1
+            },
+            "unbreakable": {},
+            "rarity": "epic"
+        },
+        "count": 1
+    },
+    "category": "equipment"
+}

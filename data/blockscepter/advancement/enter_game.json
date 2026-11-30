@@ -1,0 +1,10 @@
+{
+    "criteria": {
+        "enter_game": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "rewards": {
+        "function": "blockscepter:otherthings/give_tutorial_book"
+    }
+}

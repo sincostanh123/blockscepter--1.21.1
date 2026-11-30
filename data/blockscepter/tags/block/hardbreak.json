@@ -1,0 +1,13 @@
+{
+    "replace": false,
+    "values": [
+      "minecraft:ender_chest",
+      "minecraft:respawn_anchor",
+      "minecraft:netherite_block",
+      "minecraft:ancient_debris",
+      "minecraft:crying_obsidian",
+      "minecraft:obsidian",
+      "minecraft:reinforced_deepslate",
+      "#blockscepter:unbreak"
+    ]
+  }
