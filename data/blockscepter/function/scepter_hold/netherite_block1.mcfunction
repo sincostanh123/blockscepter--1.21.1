@@ -1,4 +1,4 @@
-tag @s add _holding_netherite_block
+tag @s add blockscepter_holding_netherite_block
 attribute @s generic.attack_damage modifier add netherite_block_modifier 20 add_value
 attribute @s generic.attack_speed modifier add netherite_block_modifier -0.2 add_multiplied_total
 attribute @s generic.attack_knockback modifier add netherite_block_modifier 5 add_value

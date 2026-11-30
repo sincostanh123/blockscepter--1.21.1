@@ -4,7 +4,7 @@ $execute $(condition) block ~ ~ ~ $(break) unless block ~ ~ ~ $(block) run retur
 $execute if block ~ ~ ~ #air run setblock ~ ~ ~ $(block)
 #say start
 
-function blockscepter:tool/block_bullet_step/circulate with entity @s data
+function blockscepter:util/bullet_block_step with entity @s data
 
 scoreboard players add @s last_ticks 1
 $execute at @s if score @s last_ticks matches $(time).. unless data entity @s data.remain run setblock ~ ~ ~ air

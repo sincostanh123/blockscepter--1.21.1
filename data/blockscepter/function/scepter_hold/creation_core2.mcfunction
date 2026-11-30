@@ -1,4 +1,4 @@
-tag @s remove _holding_creation_scepter
+tag @s remove blockscepter_holding_creation_scepter
 execute if data entity @s attributes[{id:"minecraft:generic.attack_damage"}].modifiers[{id:"minecraft:creation_scepter_modifier"}] run attribute @s generic.attack_damage modifier remove creation_scepter_modifier
 execute if data entity @s attributes[{id:"minecraft:generic.attack_speed"}].modifiers[{id:"minecraft:creation_scepter_modifier"}] run attribute @s generic.attack_speed modifier remove creation_scepter_modifier
 execute if data entity @s attributes[{id:"minecraft:player.entity_interaction_range"}].modifiers[{id:"minecraft:creation_scepter_modifier"}] run attribute @s player.entity_interaction_range modifier remove creation_scepter_modifier

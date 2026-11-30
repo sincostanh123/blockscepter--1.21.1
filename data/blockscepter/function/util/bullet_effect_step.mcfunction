@@ -10,4 +10,4 @@ $execute if score @s crushed matches 0 as @e[type=!item,dx=0,dy=0,dz=0,nbt=!{UUI
 execute if score @s crushed matches 0 run tp @s ^ ^ ^1
 execute if score @s crushed matches 0 run scoreboard players add @s move_in_tick 1
 
-$execute as @s at @s if score @s crushed matches 0 unless score @s move_in_tick matches $(v).. run function blockscepter:tool/effect_bullet_step/circulate with entity @s data
+$execute as @s at @s if score @s crushed matches 0 unless score @s move_in_tick matches $(v).. run function blockscepter:util/bullet_effect_step with entity @s data

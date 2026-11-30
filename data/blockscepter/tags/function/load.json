@@ -1,6 +1,6 @@
 {
 	"replace": false,
 	"values":[
-		"blockscepter:system/load"
+		"blockscepter:main/load"
 	]
 }

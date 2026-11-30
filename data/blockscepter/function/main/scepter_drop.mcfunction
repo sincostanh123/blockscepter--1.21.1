@@ -1,6 +1,6 @@
 #设置传参
-summon marker ~ ~ ~ {Tags:["use_information"],data:{user:{}}}
-data modify entity @e[tag=use_information,limit=1,type=marker] data.user set from entity @s UUID 
+summon marker ~ ~ ~ {Tags:["blockscepter_scepter_drop_args"],data:{user:{}}}
+data modify entity @e[tag=blockscepter_scepter_drop_args,limit=1,type=marker] data.user set from entity @s UUID 
 
 #自动补充:
 
@@ -18,14 +18,14 @@ execute if items entity @s weapon.offhand minecraft:campfire run function blocks
 #酿造台
 execute if items entity @s weapon.offhand minecraft:brewing_stand run function blockscepter:scepter_drop/brewing_stand
 #冰
-execute if items entity @s weapon.offhand #blockscepter:ice run function blockscepter:scepter_drop/ice with entity @n[type=marker,tag=use_information] data
+execute if items entity @s weapon.offhand #blockscepter:ice run function blockscepter:scepter_drop/ice with entity @n[type=marker,tag=blockscepter_scepter_drop_args] data
 #雪
-execute if items entity @s weapon.offhand #blockscepter:snow run function blockscepter:scepter_drop/snow_block with entity @n[type=marker,tag=use_information] data
+execute if items entity @s weapon.offhand #blockscepter:snow run function blockscepter:scepter_drop/snow_block with entity @n[type=marker,tag=blockscepter_scepter_drop_args] data
 #音符盒
-execute if items entity @s weapon.offhand note_block run function blockscepter:scepter_drop/note_block with entity @n[type=marker,tag=use_information] data
+execute if items entity @s weapon.offhand note_block run function blockscepter:scepter_drop/note_block with entity @n[type=marker,tag=blockscepter_scepter_drop_args] data
 #末影珍珠
-execute if items entity @s weapon.offhand ender_pearl run function blockscepter:scepter_drop/ender_pearl with entity @n[type=marker,tag=use_information] data
+execute if items entity @s weapon.offhand ender_pearl run function blockscepter:scepter_drop/ender_pearl with entity @n[type=marker,tag=blockscepter_scepter_drop_args] data
 
 
 
-kill @e[tag=use_information,limit=1,type=marker]
+kill @e[tag=blockscepter_scepter_drop_args,limit=1,type=marker]

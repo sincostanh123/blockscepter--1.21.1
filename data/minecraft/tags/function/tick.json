@@ -1,6 +1,6 @@
 {
     "values": [
-        "blockscepter:system/tick"
+        "blockscepter:main/tick"
     ],
     "replace": false
   }

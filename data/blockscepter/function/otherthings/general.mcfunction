@@ -1,4 +1,4 @@
-summon armor_stand ~ ~ ~ {Pose:{Head:[-15f,0f,0f],LeftArm:[-120f,-30f,0f]},Tags:["god_armors"],ShowArms:1b,NoBasePlate:1b}
+summon armor_stand ~ ~ ~ {Pose:{Head:[-15f,0f,0f],LeftArm:[-120f,-30f,0f]},Tags:["blockscepter_god_armors"],ShowArms:1b,NoBasePlate:1b}
 data modify entity @n[type=armor_stand] HandItems set value [{id:"netherite_sword",components:{enchantments:{levels:{sharpness:5,sweeping_edge:3,looting:3,fire_aspect:2,unbreaking:3,mending:1}}}},{id:"minecraft:crossbow",components:{"minecraft:enchantments":{levels:{"minecraft:quick_charge":5,"minecraft:multishot":1,"minecraft:piercing":4,"minecraft:infinity":1,"minecraft:power":5,"minecraft:flame":1,"unbreaking":3,mending:1}}}}]
 data modify entity @n[type=armor_stand] ArmorItems[0] set value {id:netherite_boots,components:{"minecraft:enchantments":{levels:{protection:4,depth_strider:3,soul_speed:3,feather_falling:4,unbreaking:3,mending:1}}}}
 data modify entity @n[type=armor_stand] ArmorItems[1] set value {id:netherite_leggings,components:{"minecraft:enchantments":{levels:{protection:4,swift_sneak:3,unbreaking:3,mending:1}}}}

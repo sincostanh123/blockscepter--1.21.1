@@ -8,6 +8,6 @@
         }
     },
     "rewards": {
-        "function": "blockscepter:system/load"
+        "function": "blockscepter:main/load"
     }
 }
