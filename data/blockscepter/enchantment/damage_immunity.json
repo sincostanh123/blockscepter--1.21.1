@@ -1,7 +1,7 @@
 {
   "anvil_cost": 0,
   "description": {
-    "translate": "explosion immunity"
+    "translate": "damage immunity"
   },
   "effects": {
     "minecraft:damage_immunity": [
@@ -35,6 +35,43 @@
                         },
                         "offhand": {
                             "items": ["minecraft:tnt"]
+                        }
+                    }
+                }
+            }
+          ]
+        }
+      },
+      {
+        "effect": {},
+        "requirements": {
+          "condition": "minecraft:all_of",
+          "terms": [
+            {
+                "condition": "minecraft:damage_source_properties",
+                "predicate": {
+                    "tags": [
+                    {
+                        "expected": true,
+                        "id": "minecraft:is_projectile"
+                    }
+                    ]
+                }
+            },
+            {
+                "condition": "entity_properties",
+                "entity": "this",
+                "predicate": {
+                    "equipment": {
+                        "mainhand": {
+                            "components": {
+                                "minecraft:custom_data": {
+                                    "blockscepter":1
+                                }
+                            }
+                        },
+                        "offhand": {
+                            "items": ["minecraft:wind_charge"]
                         }
                     }
                 }

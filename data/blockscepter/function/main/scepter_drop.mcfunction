@@ -25,7 +25,8 @@ execute if items entity @s weapon.offhand #blockscepter:snow run function blocks
 execute if items entity @s weapon.offhand note_block run function blockscepter:scepter_drop/note_block with entity @n[type=marker,tag=blockscepter_scepter_drop_args] data
 #末影珍珠
 execute if items entity @s weapon.offhand ender_pearl run function blockscepter:scepter_drop/ender_pearl with entity @n[type=marker,tag=blockscepter_scepter_drop_args] data
-
+#风弹
+execute if items entity @s weapon.offhand minecraft:wind_charge run function blockscepter:scepter_drop/wind_charge with entity @n[tag=blockscepter_scepter_drop_args] data
 
 
 kill @e[tag=blockscepter_scepter_drop_args,limit=1,type=marker]

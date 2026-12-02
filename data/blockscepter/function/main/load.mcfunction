@@ -6,6 +6,8 @@ scoreboard players set @a crossbow_use 0
 scoreboard objectives add crossbow_drop minecraft.dropped:minecraft.crossbow
 scoreboard players set @a crossbow_drop 0 
 scoreboard objectives add use minecraft.used:minecraft.carrot_on_a_stick
+scoreboard objectives add user_yaw dummy
+scoreboard objectives add user_pitch dummy
 scoreboard objectives add jukebox_use dummy
 scoreboard objectives add bless_tick dummy
 scoreboard objectives add armor_tick dummy
@@ -38,9 +40,9 @@ fill 26999 0 26999 27001 2 26999 bedrock
 fill 26999 0 26999 26999 2 27001 bedrock
 fill 27001 0 26999 27001 2 27001 bedrock
 fill 26999 0 27001 27001 2 27001 bedrock
-item replace block 27000 0 27000 container.0 with crossbow[custom_model_data=1,custom_data={blockscepter:1b},charged_projectiles=[{id:arrow}],item_name='"权杖"',rarity="rare",hide_additional_tooltip={},enchantments={"blockscepter:explosion_immunity":1}]
-item replace block 27000 0 27000 container.1 with crossbow[custom_model_data=1,custom_data={blockscepter:1b},charged_projectiles=[{id:arrow}],item_name='"权杖"',rarity="rare",hide_additional_tooltip={},enchantments={"blockscepter:explosion_immunity":1}]
-item replace block 27000 0 27000 container.2 with crossbow[custom_data={creation_scepter:1b,blockscepter:1b},custom_model_data=33550336,item_name='"创世权杖"',rarity="epic",hide_additional_tooltip={},enchantments={"blockscepter:explosion_immunity":1}]
+item replace block 27000 0 27000 container.0 with crossbow[custom_model_data=1,custom_data={blockscepter:1b},charged_projectiles=[{id:arrow}],item_name='"权杖"',rarity="rare",hide_additional_tooltip={},enchantments={"blockscepter:damage_immunity":1}]
+item replace block 27000 0 27000 container.1 with crossbow[custom_model_data=1,custom_data={blockscepter:1b},charged_projectiles=[{id:arrow}],item_name='"权杖"',rarity="rare",hide_additional_tooltip={},enchantments={"blockscepter:damage_immunity":1}]
+item replace block 27000 0 27000 container.2 with crossbow[custom_data={creation_scepter:1b,blockscepter:1b},custom_model_data=33550336,item_name='"创世权杖"',rarity="epic",hide_additional_tooltip={},enchantments={"blockscepter:damage_immunity":1}]
 
 
 advancement grant @a only blockscepter:enter_game enter_game
