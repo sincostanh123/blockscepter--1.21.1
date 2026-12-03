@@ -6,6 +6,7 @@ scoreboard players set @a crossbow_use 0
 scoreboard objectives add crossbow_drop minecraft.dropped:minecraft.crossbow
 scoreboard players set @a crossbow_drop 0 
 scoreboard objectives add use minecraft.used:minecraft.carrot_on_a_stick
+scoreboard objectives add dispenser_mode dummy
 scoreboard objectives add user_yaw dummy
 scoreboard objectives add user_pitch dummy
 scoreboard objectives add jukebox_use dummy

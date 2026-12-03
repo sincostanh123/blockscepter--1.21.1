@@ -5,6 +5,6 @@ data modify entity @n[type=marker,tag=blockscepter_pickaxe1_args] data.silk_touc
 summon marker ^ ^ ^ {Tags:["blockscepter_staring_block_args"]}
 function blockscepter:util/staring_block_cast {distance:6}
 
-execute as @n[tag=blockscepter_staring_block_args,type=marker] at @s unless block ~ ~ ~ air run function blockscepter:scepter_use/pickaxe2 with entity @n[type=marker,tag=blockscepter_pickaxe1_args] data
+execute as @n[tag=blockscepter_staring_block_args,type=marker] at @s unless block ~ ~ ~ air unless block ~ ~ ~ #blockscepter:unbreak run function blockscepter:scepter_use/pickaxe2 with entity @n[type=marker,tag=blockscepter_pickaxe1_args] data
 kill @n[type=marker,tag=blockscepter_pickaxe1_args]
 kill @n[type=marker,tag=blockscepter_staring_block_args]
