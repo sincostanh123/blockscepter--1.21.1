@@ -1,8 +1,2 @@
-summon marker ~ ~ ~ {Tags:["blockscepter_calc_motion_args"]}
-function blockscepter:util/calc_motion {v:0.020}
-
-
-execute anchored eyes run summon fireball ^ ^ ^2 {Tags:["blockscepter_summoned"]}
-data modify entity @n[type=fireball,tag=blockscepter_summoned] Motion set from entity @n[tag=blockscepter_calc_motion_args,type=marker] Motion
+function blockscepter:util/summon_motioned_entity {entity:"fireball",pos:"^ ^ ^2",motion_percent:0.020,Tags:""}
 data modify entity @n[type=fireball,tag=blockscepter_summoned] Owner set from entity @s UUID
-kill @n[type=marker,tag=blockscepter_calc_motion_args]

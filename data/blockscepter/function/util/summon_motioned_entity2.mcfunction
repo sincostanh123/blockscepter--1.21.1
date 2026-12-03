@@ -1,0 +1,1 @@
+$execute anchored eyes run summon $(entity) $(pos) {Tags:["blockscepter_summoned"],Motion:$(Motion)}

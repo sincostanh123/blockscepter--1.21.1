@@ -74,6 +74,8 @@ execute if items entity @s weapon.offhand #minecraft:pickaxes run function block
 execute if items entity @s weapon.offhand #blockscepter:armor run function blockscepter:scepter_use/armor
 #风弹
 execute if items entity @s weapon.offhand minecraft:wind_charge run function blockscepter:scepter_use/wind_charge with entity @n[tag=blockscepter_scepter_use_args,type=marker] data
+#发射器
+execute if items entity @s weapon.offhand minecraft:dispenser run function blockscepter:scepter_use/dispenser with entity @n[tag=blockscepter_scepter_use_args,type=marker] data
 
 #创造核心
 execute if items entity @s weapon.offhand minecraft:carrot_on_a_stick if data entity @s Inventory[-1].components."minecraft:custom_data".creation_core run function blockscepter:scepter_use/creation_core with entity @n[tag=blockscepter_scepter_use_args,type=marker] data

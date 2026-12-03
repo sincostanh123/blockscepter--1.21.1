@@ -1,8 +1,2 @@
-summon marker ~ ~ ~ {Tags:["blockscepter_calc_motion_args"]}
-function blockscepter:util/calc_motion {v:0.015}
-
-execute anchored eyes run summon wind_charge ^ ^ ^1 {Tags:["blockscepter_summoned"]}
-data modify entity @n[type=wind_charge,tag=blockscepter_summoned] Motion set from entity @n[tag=blockscepter_calc_motion_args,type=marker] Motion
+function blockscepter:util/summon_motioned_entity {entity:"wind_charge",pos:"^ ^ ^1",motion_percent:0.015,Tags:""}
 data modify entity @n[type=wind_charge,tag=blockscepter_summoned] Owner set from entity @s UUID
-
-kill @n[type=marker,tag=blockscepter_calc_motion_args]
