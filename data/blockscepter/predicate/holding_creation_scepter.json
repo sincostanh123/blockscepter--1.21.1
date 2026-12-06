@@ -1,5 +1,5 @@
 {
-    "condition": "entity_properties",
+    "condition": "minecraft:entity_properties",
     "entity": "this",
     "predicate": {
         "equipment": {
@@ -7,7 +7,8 @@
                 "items": "crossbow",
                 "components": {
                     "custom_data": {
-                        "creation_scepter": 1
+                        "creation_scepter": 1,
+                        "blockscepter": 1
                     }
                 }
             }

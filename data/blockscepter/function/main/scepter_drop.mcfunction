@@ -2,11 +2,6 @@
 summon marker ~ ~ ~ {Tags:["blockscepter_scepter_drop_args"],data:{user:{}}}
 data modify entity @e[tag=blockscepter_scepter_drop_args,limit=1,type=marker] data.user set from entity @s UUID 
 
-#自动补充:
-
-#execute if items entity @s weapon.offhand * run item replace entity @s weapon.mainhand from block 27000 0 27000 container.0
-#execute if items entity @s weapon.offhand * run kill @e[type=item,nbt={Item:{id:"minecraft:crossbow",components:{"minecraft:custom_data":{blockscepter:1}}}}]
-
 #基岩
 execute if items entity @s weapon.offhand minecraft:bedrock run function blockscepter:scepter_drop/bedrock
 #tnt

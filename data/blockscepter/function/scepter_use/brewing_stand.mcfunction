@@ -9,4 +9,3 @@ effect give @s strength 480 1
 effect give @s regeneration 480 2
 effect give @s resistance 480 1
 # effect give @s invisibility 480 1
-

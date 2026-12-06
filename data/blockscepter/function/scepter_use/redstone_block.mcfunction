@@ -1,4 +1,3 @@
-#$kill @e[type=arrow,nbt={Owner:$(user)}]
 playsound item.blockgun.light master @s ~ ~ ~ 0.5
 
 execute anchored eyes run summon marker ^ ^ ^1 {Tags:["blockscepter_shot_head","blockscepter_redstone_liser","blockscepter_effect_bullet"],data:{user:0}}

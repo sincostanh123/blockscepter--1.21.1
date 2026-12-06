@@ -1,4 +1,3 @@
-#$kill @e[type=arrow,nbt={Owner:$(user)}]
 playsound block.note_block.banjo master @s ~ ~ ~ 0.5
 
 execute anchored eyes run summon marker ^ ^ ^1 {Tags:["blockscepter_shot_head","blockscepter_note_liser","blockscepter_effect_bullet"],data:{user:0}}

@@ -1,6 +1,4 @@
-#function blockscepter:util/bullet_summon_cluster {Tags:'["blockscepter_shot_head","blockscepter_obsidian_ball","blockscepter_block_bullet"]',r:2}
 execute anchored eyes run summon marker ^ ^ ^3 {Tags:["blockscepter_shot_head","blockscepter_obsidian_ball","blockscepter_block_bullet","blockscepter_ball_core"],data:{user:1}}
-#data modify entity @n[tag=blockscepter_ball_core,type=marker] Rotation set from entity @s Rotation
 execute as @n[tag=blockscepter_ball_core,type=marker] at @s run function blockscepter:util/bullet_summon_cluster {Tags:'["blockscepter_shot_head","blockscepter_obsidian_ball","blockscepter_block_bullet"]',r:2}
 $execute as @e[tag=blockscepter_obsidian_ball,type=marker,distance=..10] run data modify entity @s data.user set value $(user)
 $execute as @e[tag=blockscepter_obsidian_ball,type=marker,distance=..10] run data modify entity @s Rotation set from entity @p[nbt={UUID:$(user)}] Rotation

@@ -1,7 +1,6 @@
 #下界合金块
-execute as @a[tag=!blockscepter_holding_netherite_block] if data entity @s SelectedItem.components."minecraft:custom_data".blockscepter if items entity @s weapon.offhand netherite_block run function blockscepter:scepter_hold/netherite_block1
-execute as @a[tag=blockscepter_holding_netherite_block] unless data entity @s SelectedItem.components."minecraft:custom_data".blockscepter run function blockscepter:scepter_hold/netherite_block2
-execute as @a[tag=blockscepter_holding_netherite_block] unless items entity @s weapon.offhand netherite_block run function blockscepter:scepter_hold/netherite_block2
+execute as @a[tag=!blockscepter_holding_netherite_block] if predicate blockscepter:holding_netherite_scepter run function blockscepter:scepter_hold/netherite_block1
+execute as @a[tag=blockscepter_holding_netherite_block] unless predicate blockscepter:holding_netherite_scepter run function blockscepter:scepter_hold/netherite_block2
 
 
 #营火
