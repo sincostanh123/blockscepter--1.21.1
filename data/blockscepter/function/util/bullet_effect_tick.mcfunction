@@ -1,9 +1,9 @@
 #say main
-scoreboard players set @s move_in_tick 0
+scoreboard players set @s bs.move_in_tick 0
 
 function blockscepter:util/bullet_effect_step with entity @s data
 
-scoreboard players add @s last_ticks 1
-#$execute if score @s last_ticks matches $(time).. run $(ifcrush)
-$execute if score @s last_ticks matches $(time).. run kill @s
+scoreboard players add @s bs.last_ticks 1
+#$execute if score @s bs.last_ticks matches $(time).. run $(ifcrush)
+$execute if score @s bs.last_ticks matches $(time).. run kill @s
 

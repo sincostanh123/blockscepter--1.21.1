@@ -1,5 +1,5 @@
 effect give @s resistance 10 4
-scoreboard players set @s bless_tick 3600
+scoreboard players set @s bs.bless_tick 3600
 tag @s add blockscepter_blessed
 
 playsound item.totem.use

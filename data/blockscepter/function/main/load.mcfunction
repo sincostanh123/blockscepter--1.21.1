@@ -1,30 +1,30 @@
 
 #[I;931879378,292243052,-1258563984,31920157]
 #加载使用次数
-scoreboard objectives add crossbow_use minecraft.used:minecraft.crossbow
-scoreboard players set @a crossbow_use 0 
-scoreboard objectives add crossbow_drop minecraft.dropped:minecraft.crossbow
-scoreboard players set @a crossbow_drop 0 
-scoreboard objectives add dispenser_mode dummy
-scoreboard objectives add jukebox_mode dummy
-scoreboard objectives add bless_tick dummy
-scoreboard objectives add armor_tick dummy
+scoreboard objectives add bs.crossbow_use minecraft.used:minecraft.crossbow
+scoreboard players set @a bs.crossbow_use 0 
+scoreboard objectives add bs.crossbow_drop minecraft.dropped:minecraft.crossbow
+scoreboard players set @a bs.crossbow_drop 0 
+scoreboard objectives add bs.dispenser_mode dummy
+scoreboard objectives add bs.jukebox_mode dummy
+scoreboard objectives add bs.bless_tick dummy
+scoreboard objectives add bs.armor_tick dummy
 
-scoreboard objectives add scepter_use dummy
-scoreboard players set @a scepter_use 0 
-scoreboard objectives add scepter_drop dummy
-scoreboard players set @a scepter_drop 0 
+scoreboard objectives add bs.scepter_use dummy
+scoreboard players set @a bs.scepter_use 0 
+scoreboard objectives add bs.scepter_drop dummy
+scoreboard players set @a bs.scepter_drop 0 
 #加载飞行物剩余刻计数
-scoreboard objectives add last_ticks dummy
-scoreboard objectives add move_in_tick dummy
-scoreboard objectives add crushed dummy
-scoreboard objectives add cd_ticks dummy
+scoreboard objectives add bs.last_ticks dummy
+scoreboard objectives add bs.move_in_tick dummy
+scoreboard objectives add bs.crushed dummy
+scoreboard objectives add bs.cd_ticks dummy
 #加载变量
-scoreboard objectives add _val dummy
-scoreboard objectives add __B dummy
-scoreboard objectives add __C dummy
-scoreboard objectives add __D dummy
-scoreboard objectives add __E dummy
+scoreboard objectives add bs._val dummy
+scoreboard objectives add bs.__B dummy
+scoreboard objectives add bs.__C dummy
+scoreboard objectives add bs.__D dummy
+scoreboard objectives add bs.__E dummy
 #加载进度箱
 
 forceload add 27000 27000

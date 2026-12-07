@@ -1,4 +1,4 @@
-scoreboard players remove @s bless_tick 1
+scoreboard players remove @s bs.bless_tick 1
 execute if data entity @s active_effects[{id:"minecraft:darkness"}] run effect clear @s darkness
 execute if data entity @s active_effects[{id:"minecraft:slowness"}] run effect clear @s slowness
 execute if data entity @s active_effects[{id:"minecraft:blindness"}] run effect clear @s blindness
@@ -11,4 +11,4 @@ execute if data entity @s active_effects[{id:"minecraft:unluck"}] run effect cle
 execute if data entity @s active_effects[{id:"minecraft:mining_fatigue"}] run effect clear @s mining_fatigue
 execute if data entity @s active_effects[{id:"minecraft:levitation"}] run effect clear @s levitation
 
-execute if score @s bless_tick matches 0 run tag @s remove blockscepter_blessed
+execute if score @s bs.bless_tick matches 0 run tag @s remove blockscepter_blessed

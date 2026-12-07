@@ -7,7 +7,7 @@ data modify entity @n[tag=blockscepter_shot_sword,type=item_display] item.compon
 
 function blockscepter:util/swap_hand_item
 function blockscepter:util/calc_sword_damage
-execute store result entity @n[tag=blockscepter_shot_sword,type=item_display] item.components."minecraft:custom_data".damage int 1 run scoreboard players get #A _val
+execute store result entity @n[tag=blockscepter_shot_sword,type=item_display] item.components."minecraft:custom_data".damage int 1 run scoreboard players get #A bs._val
 function blockscepter:util/swap_hand_item
 
 playsound entity.player.attack.crit
