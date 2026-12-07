@@ -1,16 +1,38 @@
 {
-    "condition": "minecraft:entity_properties",
-    "entity": "this",
-    "predicate": {
-        "equipment": {
-            "mainhand": {
-                "items": "crossbow",
-                "components": {
-                    "custom_data": {
-                        "blockscepter":1
+    "condition": "minecraft:any_of",
+    "terms": [
+        {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "equipment": {
+                    "mainhand": {
+                        "items": "crossbow",
+                        "components": {
+                            "custom_data": {
+                                "blockscepter":1
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "equipment": {
+                    "mainhand": {
+                        "items": "crossbow",
+                        "components": {
+                            "custom_data": {
+                                "creation_scepter":1,
+                                "blockscepter":1
+                            }
+                        }
                     }
                 }
             }
         }
-    }
+    ]
 }

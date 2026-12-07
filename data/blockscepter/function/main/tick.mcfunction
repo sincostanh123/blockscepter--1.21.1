@@ -24,9 +24,7 @@ execute as @a at @s run function blockscepter:main/scepter_hold
 
 #cd
 execute as @a[tag=blockscepter_incd] at @s run function blockscepter:util/cooldown_tick
-
-execute as @a[tag=!blockscepter_incd] if predicate blockscepter:holding_scepter if data entity @s SelectedItem.components."minecraft:damage" unless predicate blockscepter:holding_creation_scepter run item replace entity @s weapon.mainhand from block 27000 0 27000 container.1
-execute as @a[tag=!blockscepter_incd] if predicate blockscepter:holding_creation_scepter if data entity @s SelectedItem.components."minecraft:damage" run item replace entity @s weapon.mainhand from block 27000 0 27000 container.2
+execute as @a[tag=!blockscepter_incd] if predicate blockscepter:holding_scepter if data entity @s SelectedItem.components."minecraft:damage" run function blockscepter:otherthings/clear_scepter_damage
 
 #持续效果
 execute as @a run function blockscepter:scepter_use/armor2
