@@ -11,7 +11,7 @@ execute as @a[tag=!blockscepter_incd,scores={bs.scepter_use=1..}] at @s run func
 scoreboard players set @a[scores={bs.crossbow_use=1..}] bs.scepter_use 0 
 scoreboard players set @a[scores={bs.crossbow_use=1..}] bs.crossbow_use 0 
 #丢出
-execute as @a[scores={bs.crossbow_drop=1..}] at @s if items entity @s weapon.offhand * run function blockscepter:otherthings/reclaim_dropped_crossbow
+execute as @a[scores={bs.crossbow_drop=1..}] at @s if items entity @s weapon.offhand * unless items entity @s weapon.mainhand * run function blockscepter:otherthings/reclaim_dropped_crossbow
 execute as @a[tag=!blockscepter_incd,scores={bs.crossbow_drop=1..}] at @s run function blockscepter:main/scepter_drop
 scoreboard players set @a bs.scepter_drop 0 
 scoreboard players set @a bs.crossbow_drop 0 
