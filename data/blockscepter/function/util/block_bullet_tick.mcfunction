@@ -4,7 +4,7 @@ $execute $(check_mode) block ~ ~ ~ $(breakable) unless block ~ ~ ~ $(block) run 
 $execute if block ~ ~ ~ #air run setblock ~ ~ ~ $(block)
 #say start
 
-function blockscepter:util/bullet_block_step with entity @s data
+function blockscepter:util/block_bullet_step with entity @s data
 
 scoreboard players add @s bs.last_ticks 1
 $execute at @s if score @s bs.last_ticks matches $(life_ticks).. unless data entity @s data.keep_block run setblock ~ ~ ~ air

@@ -1,6 +1,6 @@
 playsound item.blockgun.hit
-execute anchored eyes positioned ^ ^-1 ^1 run function blockscepter:util/fill_sphere {r:2,block:"minecraft:air"}
-execute anchored eyes positioned ^ ^-1 ^2 run function blockscepter:util/fill_sphere {r:2,block:"minecraft:air"}
+execute anchored eyes positioned ^ ^-1 ^1 run function blockscepter:util/fill_block_sphere {r:2,block:"minecraft:air"}
+execute anchored eyes positioned ^ ^-1 ^2 run function blockscepter:util/fill_block_sphere {r:2,block:"minecraft:air"}
 
 particle minecraft:dust{color:[0.5d,0.5d,1d],scale:3} ^ ^1.6 ^2 2 1 2 0 60 force
 

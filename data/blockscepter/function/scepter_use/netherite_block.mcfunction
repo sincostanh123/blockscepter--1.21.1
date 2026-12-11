@@ -1,8 +1,8 @@
 playsound item.blockgun.hit
 
-execute positioned ^ ^1 ^1 run function blockscepter:util/fill_sphere {r:3,block:"minecraft:air"}
-execute positioned ^ ^1 ^2 run function blockscepter:util/fill_sphere {r:3,block:"minecraft:air"}
-execute positioned ^ ^1 ^3 run function blockscepter:util/fill_sphere {r:3,block:"minecraft:air"}
+execute positioned ^ ^1 ^1 run function blockscepter:util/fill_block_sphere {r:3,block:"minecraft:air"}
+execute positioned ^ ^1 ^2 run function blockscepter:util/fill_block_sphere {r:3,block:"minecraft:air"}
+execute positioned ^ ^1 ^3 run function blockscepter:util/fill_block_sphere {r:3,block:"minecraft:air"}
 
 summon tnt ^ ^ ^0.5 {fuse:-1}
 effect give @s resistance 1 4
