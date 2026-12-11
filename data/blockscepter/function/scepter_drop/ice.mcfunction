@@ -4,7 +4,7 @@ execute as @n[tag=blockscepter_ball_core,type=marker] at @s run function blocksc
 
 $execute as @e[tag=blockscepter_ice_ball,type=marker,distance=..10] run data modify entity @s data.user set value $(user)
 $execute as @e[tag=blockscepter_ice_ball,type=marker,distance=..10] run data modify entity @s Rotation set from entity @n[nbt={UUID:$(user)}] Rotation
-execute as @e[tag=blockscepter_ice_ball,type=marker,distance=..10] run data merge entity @s {data:{block:"minecraft:ice",condition:"unless",break:"#blockscepter:air",time:15,v:1,damage:17,ifcrush:"tp @s ~ ~ ~",remain:{},effect:"data merge entity @s {TicksFrozen:1000s}"}}
+execute as @e[tag=blockscepter_ice_ball,type=marker,distance=..10] run data merge entity @s {data:{block:"minecraft:ice",check_mode:"unless",breakable:"#blockscepter:air",life_ticks:15,v:1,damage:17,on_crush:"tp @s ~ ~ ~",keep_block:{},pass_by_entity:"data merge entity @s {TicksFrozen:1000s}"}}
 
 # playsound block..break
 function blockscepter:util/cooldown_start {cd:25}

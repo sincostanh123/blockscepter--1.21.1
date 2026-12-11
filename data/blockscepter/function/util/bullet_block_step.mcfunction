@@ -1,16 +1,16 @@
 scoreboard players set @s bs.crushed 0
-$execute $(condition) block ^ ^ ^1 $(break) unless block ^ ^ ^1 $(block) run scoreboard players set @s bs.crushed 1
-$execute if data entity @s data.crush_entity if entity @e[nbt=!{UUID:$(user)},dx=0,dy=0,dz=0] run scoreboard players set @s bs.crushed 1
-$execute if score @s bs.crushed matches 1 run $(ifcrush)
-execute if score @s bs.crushed matches 1 unless data entity @s data.remain run setblock ~ ~ ~ air
+$execute $(check_mode) block ^ ^ ^1 $(breakable) unless block ^ ^ ^1 $(block) run scoreboard players set @s bs.crushed 1
+$execute if data entity @s data.crush_on_entity if entity @e[nbt=!{UUID:$(user)},dx=0,dy=0,dz=0] run scoreboard players set @s bs.crushed 1
+$execute if score @s bs.crushed matches 1 run $(on_crush)
+execute if score @s bs.crushed matches 1 unless data entity @s data.keep_block run setblock ~ ~ ~ air
 #execute if score @s bs.crushed matches 1 run say crushed
 execute if score @s bs.crushed matches 1 run kill @s
 execute if score @s bs.crushed matches 1 run return fail
 
-execute if score @s bs.crushed matches 0 unless data entity @s data.track run setblock ^ ^ ^ air
+execute if score @s bs.crushed matches 0 unless data entity @s data.leave_trail run setblock ^ ^ ^ air
 $execute if score @s bs.crushed matches 0 run setblock ^ ^ ^1 $(block)
 $execute if score @s bs.crushed matches 0 as @e[type=!item,dx=0,dy=0,dz=0,nbt=!{UUID:$(user)}] run damage @s $(damage) generic by @e[nbt={UUID:$(user)},limit=1]
-$execute if score @s bs.crushed matches 0 as @e[type=!item,dx=0,dy=0,dz=0,nbt=!{UUID:$(user)},type=!marker] at @s run $(effect)
+$execute if score @s bs.crushed matches 0 as @e[type=!item,dx=0,dy=0,dz=0,nbt=!{UUID:$(user)},type=!marker] at @s run $(pass_by_entity)
 
 execute if score @s bs.crushed matches 0 run tp @s ^ ^ ^1
 execute if score @s bs.crushed matches 0 run scoreboard players add @s bs.move_in_tick 1

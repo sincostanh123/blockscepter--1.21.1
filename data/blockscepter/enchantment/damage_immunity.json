@@ -77,6 +77,77 @@
                                 "tags": [
                                 {
                                     "expected": true,
+                                    "id": "minecraft:is_explosion"
+                                }
+                                ]
+                            }
+                        },
+                        {
+                            "condition":"any_of",
+                            "terms": [
+                                {
+                                    "condition": "entity_properties",
+                                    "entity": "this",
+                                    "predicate": {
+                                        "equipment": {
+                                            "mainhand": {
+                                                "components": {
+                                                    "minecraft:custom_data": {
+                                                        "blockscepter":1
+                                                    }
+                                                }
+                                            },
+                                            "offhand": {
+                                                "items": ["minecraft:lapis_block"]
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "condition": "entity_properties",
+                                    "entity": "this",
+                                    "predicate": {
+                                        "equipment": {
+                                            "mainhand": {
+                                                "components": {
+                                                    "minecraft:custom_data": {
+                                                        "blockscepter":1,
+                                                        "creation_scepter":1
+                                                    }
+                                                }
+                                            },
+                                            "offhand": {
+                                                "items": ["minecraft:lapis_block"]
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "condition": "entity_properties",
+                            "entity":"direct_attacker",
+                            "predicate": {
+                                "type": "minecraft:firework_rocket",
+                                "nbt": {
+                                    "Tags": ["blockscepter_lapis_block_effect"]
+                                }
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "effect": {},
+                "requirements": {
+                    "condition": "minecraft:all_of",
+                    "terms": [
+                        {
+                            "condition": "minecraft:damage_source_properties",
+                            "predicate": {
+                                "tags": [
+                                {
+                                    "expected": true,
                                     "id": "minecraft:is_projectile"
                                 }
                                 ]

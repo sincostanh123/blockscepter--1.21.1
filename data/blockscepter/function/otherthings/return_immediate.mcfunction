@@ -3,5 +3,5 @@ data modify entity @n[type=marker,tag=blockscepter_return_immediate_args] data.x
 data modify entity @n[type=marker,tag=blockscepter_return_immediate_args] data.y set from entity @s LastDeathLocation.pos[1]
 data modify entity @n[type=marker,tag=blockscepter_return_immediate_args] data.z set from entity @s LastDeathLocation.pos[2]
 data modify entity @n[type=marker,tag=blockscepter_return_immediate_args] data.dimension set from entity @s LastDeathLocation.dimension
-function blockscepter:return_immediate2 with entity @n[type=marker,tag=blockscepter_return_immediate_args] data
+function blockscepter:otherthings/return_immediate2 with entity @n[type=marker,tag=blockscepter_return_immediate_args] data
 kill @n[type=marker,tag=blockscepter_return_immediate_args]
