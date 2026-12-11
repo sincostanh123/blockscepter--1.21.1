@@ -27,7 +27,6 @@ execute as @a[tag=blockscepter_incd] at @s run function blockscepter:util/cooldo
 execute as @a[tag=!blockscepter_incd] if predicate blockscepter:holding_scepter if data entity @s SelectedItem.components."minecraft:damage" run function blockscepter:otherthings/clear_scepter_damage
 
 #持续效果
-execute as @a run function blockscepter:scepter_use/armor2
-execute as @a[tag=blockscepter_blessed] run function blockscepter:scepter_use/totem_of_undying2
+execute as @a at @s run function blockscepter:main/scepter_effect
 
 

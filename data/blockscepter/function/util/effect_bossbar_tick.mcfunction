@@ -1,0 +1,2 @@
+$execute store result bossbar blockscepter:$(effect)_$(user_id) value run scoreboard players get @s $(effect_score_id)
+$execute if score @s $(effect_score_id) matches ..0 run bossbar remove blockscepter:$(effect)_$(user_id)

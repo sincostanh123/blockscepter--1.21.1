@@ -1,6 +1,7 @@
 #设置传参
-summon marker ~ ~ ~ {Tags:["blockscepter_scepter_use_args"],data:{user:{}}}
-data modify entity @e[tag=blockscepter_scepter_use_args,limit=1,type=marker] data.user set from entity @s UUID 
+summon marker ~ ~ ~ {Tags:["blockscepter_scepter_use_args"],data:{user:{},user_id:1}}
+data modify entity @n[tag=blockscepter_scepter_use_args,limit=1,type=marker] data.user set from entity @s UUID 
+data modify entity @n[tag=blockscepter_scepter_use_args,limit=1,type=marker] data.user_id set from entity @s UUID[0]
 
 #tnt
 execute if items entity @s weapon.offhand minecraft:tnt run function blockscepter:scepter_use/tnt with entity @n[tag=blockscepter_scepter_use_args,type=marker] data
@@ -71,7 +72,7 @@ execute if items entity @s weapon.offhand minecraft:golden_carrot run function b
 #镐
 execute if items entity @s weapon.offhand #minecraft:pickaxes run function blockscepter:scepter_use/pickaxe1
 #护甲
-execute if items entity @s weapon.offhand #blockscepter:armor run function blockscepter:scepter_use/armor
+execute if items entity @s weapon.offhand #blockscepter:armor run function blockscepter:scepter_use/armor with entity @n[tag=blockscepter_scepter_use_args,type=marker] data
 #风弹
 execute if items entity @s weapon.offhand minecraft:wind_charge run function blockscepter:scepter_use/wind_charge with entity @n[tag=blockscepter_scepter_use_args,type=marker] data
 #发射器
