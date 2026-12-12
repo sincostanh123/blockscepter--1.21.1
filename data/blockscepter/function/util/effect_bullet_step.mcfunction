@@ -8,7 +8,7 @@ execute if score @s bs.crushed matches 1 run kill @s
 execute if score @s bs.crushed matches 0 run setblock ^ ^ ^1 air
 $execute if score @s bs.crushed matches 0 run $(trail_particle)
 $execute if score @s bs.crushed matches 0 as @e[type=!item,type=!marker,dx=0,dy=0,dz=0,nbt=!{UUID:$(user)}] run $(pass_by_entity)
-$execute if score @s bs.crushed matches 0 as @e[type=!item,dx=0,dy=0,dz=0,nbt=!{UUID:$(user)}] run damage @s $(damage) generic by @n[nbt={UUID:$(user)}]
+$execute if score @s bs.crushed matches 0 as @e[type=!item,dx=0,dy=0,dz=0,nbt=!{UUID:$(user)}] run damage @s $(damage) $(damage_type) by @n[nbt={UUID:$(user)}]
 execute if score @s bs.crushed matches 0 run tp @s ^ ^ ^1
 execute if score @s bs.crushed matches 0 run scoreboard players add @s bs.move_in_tick 1
 
