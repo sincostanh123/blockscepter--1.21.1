@@ -1,0 +1,1 @@
+give @s crossbow[custom_model_data=1,custom_data={blockscepter:1b},charged_projectiles=[{id:arrow}],item_name='"权杖"',rarity="rare",hide_additional_tooltip={},enchantments={"blockscepter:damage_immunity":1}]
