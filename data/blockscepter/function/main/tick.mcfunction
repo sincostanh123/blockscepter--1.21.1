@@ -18,6 +18,7 @@ scoreboard players set @a bs.crossbow_drop 0
 execute as @e[tag=blockscepter_shot_sword] at @s run function blockscepter:scepter_use/swords2 with entity @s item.components."minecraft:custom_data"
 execute as @e[tag=blockscepter_block_bullet,type=marker] run execute at @s run function blockscepter:util/block_bullet_tick with entity @s data
 execute as @e[tag=blockscepter_effect_bullet,type=marker] run execute at @s run function blockscepter:util/effect_bullet_tick with entity @s data
+execute as @e[type=tnt,tag=blockscepter_summoned] at @s run function blockscepter:scepter_use/tnt2
 #持有效果
 execute as @a at @s run function blockscepter:main/scepter_hold
 
