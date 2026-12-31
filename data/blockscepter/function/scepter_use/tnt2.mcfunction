@@ -1,5 +1,5 @@
-execute store result score @s bs._val run data get entity @s OnGround
-execute if score @s bs._val matches 1 run data modify entity @s fuse set value -1
+execute store result score @s bs.val run data get entity @s OnGround
+execute if score @s bs.val matches 1 run data modify entity @s fuse set value -1
 execute unless block ~ ~1 ~ #blockscepter:air run data modify entity @s fuse set value -1
 
 execute unless block ~-1 ~ ~ #blockscepter:air run function blockscepter:scepter_use/tnt2_block_check {axis:0,range:"..51"}

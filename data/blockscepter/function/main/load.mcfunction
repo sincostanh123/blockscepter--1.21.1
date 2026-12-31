@@ -1,5 +1,3 @@
-
-#[I;931879378,292243052,-1258563984,31920157]
 #加载使用次数
 scoreboard objectives add bs.crossbow_use minecraft.used:minecraft.crossbow
 scoreboard players set @a bs.crossbow_use 0 
@@ -21,11 +19,8 @@ scoreboard objectives add bs.crushed dummy
 scoreboard objectives add bs.cd_ticks dummy
 scoreboard objectives add bs.owner_id dummy
 #加载变量
-scoreboard objectives add bs._val dummy
-scoreboard objectives add bs.__B dummy
-scoreboard objectives add bs.__C dummy
-scoreboard objectives add bs.__D dummy
-scoreboard objectives add bs.__E dummy
+scoreboard objectives add bs.val dummy
+
 #加载进度箱
 
 forceload add 27000 27000
