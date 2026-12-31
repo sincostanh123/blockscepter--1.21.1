@@ -5,6 +5,6 @@
         }
     },
     "rewards": {
-        "function": "blockscepter:otherthings/give_tutorial_book"
+        "function": "blockscepter:helper/give_tutorial_book"
     }
 }

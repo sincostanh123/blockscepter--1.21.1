@@ -82,4 +82,4 @@ execute if items entity @s weapon.offhand minecraft:carrot_on_a_stick[custom_dat
 
 
 #空手
-execute unless items entity @s weapon.offhand * run function blockscepter:otherthings/target_block_collect with storage blockscepter:args use
+execute unless items entity @s weapon.offhand * run function blockscepter:helper/target_block_collect with storage blockscepter:args use

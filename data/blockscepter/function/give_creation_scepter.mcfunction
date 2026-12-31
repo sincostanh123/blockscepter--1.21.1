@@ -1,0 +1,1 @@
+give @s crossbow[custom_data={creation_scepter:1b,blockscepter:1b},custom_model_data=33550336,item_name='"创世权杖"',rarity="epic",hide_additional_tooltip={},enchantments={"blockscepter:damage_immunity":1}]

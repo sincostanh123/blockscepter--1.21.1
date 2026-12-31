@@ -94,5 +94,5 @@ with open("data/blockscepter/function/1test.mcfunction", "w",encoding="utf-8") a
     f.write(function_1test)
 with open("data/blockscepter/tags/item/usable.json", "w",encoding="utf-8") as f:
     f.write(tag)
-with open("data/blockscepter/function/otherthings/give_tutorial_book.mcfunction", "w",encoding="utf-8") as f:
+with open("data/blockscepter/function/helper/give_tutorial_book.mcfunction", "w",encoding="utf-8") as f:
     f.write(give_book_command)

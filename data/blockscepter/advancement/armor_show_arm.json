@@ -10,6 +10,6 @@
         }
     },
     "rewards": {
-        "function": "blockscepter:otherthings/show_arm"
+        "function": "blockscepter:helper/show_arm"
     }
 }
