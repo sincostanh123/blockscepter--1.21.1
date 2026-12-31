@@ -21,12 +21,12 @@ execute as @e[tag=blockscepter_effect_bullet,type=marker] run execute at @s run 
 execute as @e[type=tnt,tag=blockscepter_summoned] at @s run function blockscepter:scepter_use/tnt2
 #持有效果
 execute as @a at @s run function blockscepter:main/scepter_hold
+#持续效果
+execute as @a at @s run function blockscepter:main/scepter_effect
 
 #cd
 execute as @a[tag=blockscepter_incd] at @s run function blockscepter:util/cooldown_tick
 execute as @a[tag=!blockscepter_incd] if predicate blockscepter:holding_scepter if data entity @s SelectedItem.components."minecraft:damage" run function blockscepter:otherthings/clear_scepter_damage
 
-#持续效果
-execute as @a at @s run function blockscepter:main/scepter_effect
 
 
