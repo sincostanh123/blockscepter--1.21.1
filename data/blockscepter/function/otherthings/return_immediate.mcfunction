@@ -1,7 +1,6 @@
-summon marker ~ ~ ~ {Tags:["blockscepter_return_immediate_args"],data:{x:0,y:0,z:0,dimension:""}}
-data modify entity @n[type=marker,tag=blockscepter_return_immediate_args] data.x set from entity @s LastDeathLocation.pos[0]
-data modify entity @n[type=marker,tag=blockscepter_return_immediate_args] data.y set from entity @s LastDeathLocation.pos[1]
-data modify entity @n[type=marker,tag=blockscepter_return_immediate_args] data.z set from entity @s LastDeathLocation.pos[2]
-data modify entity @n[type=marker,tag=blockscepter_return_immediate_args] data.dimension set from entity @s LastDeathLocation.dimension
-function blockscepter:otherthings/return_immediate2 with entity @n[type=marker,tag=blockscepter_return_immediate_args] data
-kill @n[type=marker,tag=blockscepter_return_immediate_args]
+execute unless data entity @s LastDeathLocation run return fail
+data modify storage blockscepter:args death set from entity @s LastDeathLocation
+data modify storage blockscepter:args death.x set from storage blockscepter:args death.pos[0]
+data modify storage blockscepter:args death.y set from storage blockscepter:args death.pos[1]
+data modify storage blockscepter:args death.z set from storage blockscepter:args death.pos[2]
+function blockscepter:otherthings/return_immediate2 with storage blockscepter:args death

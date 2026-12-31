@@ -1,6 +1,5 @@
 #设置传参
-summon marker ~ ~ ~ {Tags:["blockscepter_scepter_drop_args"],data:{user:{}}}
-data modify entity @e[tag=blockscepter_scepter_drop_args,limit=1,type=marker] data.user set from entity @s UUID 
+execute if items entity @s weapon.offhand #blockscepter:ice run data modify storage blockscepter:args drop.user set from entity @s UUID
 
 #基岩
 execute if items entity @s weapon.offhand minecraft:bedrock run function blockscepter:scepter_drop/bedrock
@@ -13,15 +12,12 @@ execute if items entity @s weapon.offhand minecraft:campfire run function blocks
 #酿造台
 execute if items entity @s weapon.offhand minecraft:brewing_stand run function blockscepter:scepter_drop/brewing_stand
 #冰
-execute if items entity @s weapon.offhand #blockscepter:ice run function blockscepter:scepter_drop/ice with entity @n[type=marker,tag=blockscepter_scepter_drop_args] data
+execute if items entity @s weapon.offhand #blockscepter:ice run function blockscepter:scepter_drop/ice with storage blockscepter:args drop
 #雪
-execute if items entity @s weapon.offhand #blockscepter:snow run function blockscepter:scepter_drop/snow_block with entity @n[type=marker,tag=blockscepter_scepter_drop_args] data
+execute if items entity @s weapon.offhand #blockscepter:snow run function blockscepter:scepter_drop/snow_block
 #音符盒
-execute if items entity @s weapon.offhand note_block run function blockscepter:scepter_drop/note_block with entity @n[type=marker,tag=blockscepter_scepter_drop_args] data
+execute if items entity @s weapon.offhand note_block run function blockscepter:scepter_drop/note_block
 #末影珍珠
-execute if items entity @s weapon.offhand ender_pearl run function blockscepter:scepter_drop/ender_pearl with entity @n[type=marker,tag=blockscepter_scepter_drop_args] data
+execute if items entity @s weapon.offhand ender_pearl run function blockscepter:scepter_drop/ender_pearl
 #风弹
-execute if items entity @s weapon.offhand minecraft:wind_charge run function blockscepter:scepter_drop/wind_charge with entity @n[tag=blockscepter_scepter_drop_args] data
-
-
-kill @e[tag=blockscepter_scepter_drop_args,limit=1,type=marker]
+execute if items entity @s weapon.offhand minecraft:wind_charge run function blockscepter:scepter_drop/wind_charge
