@@ -1,2 +1,2 @@
-$execute as @e[distance=..4,nbt=!{UUID:$(user)}] run damage @s 15 magic by @n[nbt={UUID:$(user)}]
+$execute as @e[distance=..4,nbt=!{UUID:$(user)}] run damage @s 15 magic by @a[scores={bs.uuid0=$(user_id)},limit=1]
 summon firework_rocket ^ ^ ^ {Tags:["blockscepter_lapis_block_effect"],LifeTime:0,FireworksItem:{id:"minecraft:firework_rocket",count:1,components:{"minecraft:fireworks":{flight_duration:0,explosions:[{shape:"large_ball",colors:[I;255],has_twinkle:1b}]}}}}

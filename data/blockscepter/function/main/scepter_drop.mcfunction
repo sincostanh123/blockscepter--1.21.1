@@ -1,5 +1,6 @@
 #设置传参
 execute if items entity @s weapon.offhand #blockscepter:ice run data modify storage blockscepter:args drop.user set from entity @s UUID
+execute if items entity @s weapon.offhand #blockscepter:ice store result storage blockscepter:args drop.user_id int 1 run scoreboard players get @s bs.uuid0
 
 #基岩
 execute if items entity @s weapon.offhand minecraft:bedrock run function blockscepter:scepter_drop/bedrock

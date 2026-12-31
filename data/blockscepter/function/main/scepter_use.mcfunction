@@ -1,6 +1,6 @@
 #设置传参
 data modify storage blockscepter:args use.user set from entity @s UUID
-data modify storage blockscepter:args use.user_id set from storage blockscepter:args use.user[0]
+execute store result storage blockscepter:args use.user_id int 1 run scoreboard players get @s bs.uuid0
 
 #tnt
 execute if items entity @s weapon.offhand minecraft:tnt run function blockscepter:scepter_use/tnt
