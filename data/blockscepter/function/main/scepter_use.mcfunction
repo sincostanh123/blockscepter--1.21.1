@@ -78,8 +78,8 @@ execute if items entity @s weapon.offhand minecraft:wind_charge run function blo
 execute if items entity @s weapon.offhand minecraft:dispenser run function blockscepter:scepter_use/dispenser
 
 #创造核心
-execute if items entity @s weapon.offhand minecraft:carrot_on_a_stick if data entity @s Inventory[-1].components."minecraft:custom_data".creation_core run function blockscepter:scepter_use/creation_core
+execute if items entity @s weapon.offhand minecraft:carrot_on_a_stick[custom_data~{creation_core:1b}] run function blockscepter:scepter_use/creation_core
 
 
 #空手
-execute unless items entity @s weapon.offhand * run function blockscepter:util/target_block_collect with storage blockscepter:args use
+execute unless items entity @s weapon.offhand * run function blockscepter:otherthings/target_block_collect with storage blockscepter:args use

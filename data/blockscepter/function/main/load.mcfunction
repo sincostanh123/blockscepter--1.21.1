@@ -18,6 +18,7 @@ scoreboard objectives add bs.move_in_tick dummy
 scoreboard objectives add bs.crushed dummy
 scoreboard objectives add bs.cd_ticks dummy
 scoreboard objectives add bs.owner_id dummy
+scoreboard objectives add bs.uuid0 dummy
 #加载变量
 scoreboard objectives add bs.val dummy
 
