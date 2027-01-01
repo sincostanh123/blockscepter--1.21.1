@@ -1,4 +1,7 @@
 #say main
+$execute $(check_mode) block ~ ~ ~ $(breakable) run kill @s
+$execute $(check_mode) block ~ ~ ~ $(breakable) run return fail
+
 scoreboard players set @s bs.move_in_tick 0
 
 function blockscepter:util/effect_bullet_step with entity @s data
